@@ -1,4 +1,4 @@
-Welcome to the oWellnez!
+Welcome to oWellnez!
 
 <img width="1440" alt="Screenshot 2024-05-20 at 5 40 19 PM" src="https://github.com/lestrel1/oWellnez/assets/99330876/70d05df8-03b0-4583-964b-7063aa761dec">
 
