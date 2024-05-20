@@ -20,5 +20,6 @@ Welcome to oWellnez!
 <img width="1440" alt="Screenshot 2024-05-20 at 5 42 51 PM" src="https://github.com/lestrel1/oWellnez/assets/99330876/4feb16de-d05e-456c-906c-6b945d542079">
 
 
+<img width="1440" alt="Screenshot 2024-05-20 at 5 46 41 PM" src="https://github.com/lestrel1/oWellnez/assets/99330876/243354a6-aef8-4e35-840f-7460cea3979b">
 
 
